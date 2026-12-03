@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+#header {
+    background-color: blue;
+    color: white;
+}
+
+.navbar {
+    background-color: blue;
+    padding: 10px;
+}
+
+.navbar li {
+    display: inline;
+    margin: 10px;
+}
+
+.navbar a {
+    color: white;
+}
+
+section {
+    padding: 20px;
+}
+
+.projectlist {
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+.skilltable {
+    margin: auto;
+    border-collapse: collapse;
+    width: 50%;
+}
+
+.skilltable th {
+    background-color: blue;
+    color: white;
+}
+
+.skilltable th,
+.skilltable td {
+    padding: 20px;
+    -ms-grid-row-span: 20px;
+}
+
+button {
+    color: white;
+    background-color: blue;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+footer {
+    background-color: blue;
+    color: white;
+    padding: 15px;
+}
+
+@keyframes changeColor {
+    from {
+        color: blue;
+    }
+    to {
+        color: purple;
+    }
+}
+
+@media (max-width: 768px) {
+    #header {
+        flex-direction: column;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul {
+        gap: 10px;
+        padding: 0;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+}
